@@ -1,0 +1,1 @@
+export const metadata={title:"PatAJonia · Viaje al Sur",description:"Diario de expedición · Patagonia · Enero 2027"}; export default function RootLayout({children}){return <html lang="es"><body>{children}</body></html>}
